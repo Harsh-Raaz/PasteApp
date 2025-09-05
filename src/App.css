@@ -1,0 +1,157 @@
+/* HTML & Body - full viewport black */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  min-height: 100%;
+  width: 100%;
+  background-color: #000000; /* pure black */
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #e0e0e0;
+}
+
+/* Center container horizontally & top start vertically */
+body {
+  display: flex;
+  justify-content: center;  /* horizontal center */
+  align-items: flex-start;  /* start from top */
+}
+
+/* Container - dark gray card */
+.container {
+  width: 95%;             /* almost full width */
+  max-width: 900px;
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+  margin: 20px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* List scrollable if many notes */
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 15px;
+  width: 100%;
+  max-height: 70vh;
+  overflow-y: auto;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+}
+
+/* Each card */
+.list-item {
+  background: #2a2a2a;
+  padding: 15px;
+  border-radius: 10px;
+  flex: 1 1 250px;
+  min-width: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+}
+
+
+/* Heading */
+.heading {
+  font-size: 28px;
+  margin-bottom: 25px;
+  font-weight: 600;
+  text-align: center;
+  color: #fff;
+}
+
+/* Form box (inputs & textarea) */
+.form-box {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  align-items: center;       /* center inputs */
+}
+
+.input, .textarea {
+  width: 90%;
+  max-width: 600px;
+  padding: 12px;
+  border: 1px solid #444;
+  border-radius: 8px;
+  background: #2a2a2a;
+  color: #fff;
+  font-size: 15px;
+  outline: none;
+}
+
+.textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.input:focus, .textarea:focus {
+  border-color: #bb86fc;
+}
+
+/* Buttons */
+.btn {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: transform 0.1s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.add-btn { background: #bb86fc; color: #121212; }
+.update-btn { background: #03dac6; color: #121212; }
+.delete-btn { background: #cf6679; }
+.share-btn { background: #03a9f4; }
+.copy-btn { background: #fbc02d; color: #121212; }
+.view-btn { background: #888; text-decoration: none; }
+.edit-btn { background: #6200ea; text-decoration: none; }
+
+/* List of cards */
+
+
+/* Each card */
+
+
+.title {
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #fff;
+  text-align: center;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+}
+
+/* Back link */
+.back-link {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 8px 14px;
+  background: #333;
+  border-radius: 6px;
+  text-decoration: none;
+  color: #fff;
+}
+
+.back-link:hover {
+  background: #444;
+}
